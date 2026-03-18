@@ -1,0 +1,1498 @@
+# Copyright (C) 2026 ThemesPixel
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Pixel Watch Center 0.0.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/pixel-watch-center\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-02-14T18:06:59+05:30\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: pixel-watch-center\n"
+
+#. Theme Name of the theme
+#: style.css
+#: inc/block-patterns.php:11
+#: patterns/footer-columns.php:92
+msgid "Pixel Watch Center"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+#: functions.php:27
+msgid "https://www.themepixels.net/products/pixel-watch-center/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "The Pixel Watch Center theme is a modern, multipurpose WordPress theme designed specifically for a watches store that wants to present its products with a minimal, elegant, and sophisticated look. Built with a clean and beautiful layout, this theme is ideal for showcasing luxury watches, smart watches, digital watches, analog watches, and premium wrist watches collections. Whether you sell men watches, women watches, or kids watches, Pixel Watch Center provides a stunning platform to highlight every detail with style. This luxurious theme is fully responsive, mobile friendly, and Retina-ready, ensuring your watch showroom looks sharp and professional across all devices. Developed using Bootstrap and optimized code, it guarantees a faster page load time, secure and clean code, and a smooth browsing experience. The user-friendly interface makes it easy for customers to explore your watch collection, browse watch accessories, and interact with animated and interactive elements. Pixel Watch Center is agency-friendly and perfect for developers who value clean code and flexibility. It comes with extensive Customization Options, powerful personalization options, and useful shortcodes to design pages without hassle. You can add eye-catching Banners, a professional Team section, and a trustworthy testimonial section to build credibility. Integrated Call to Action Buttons (CTA) help drive conversions, while built-in social media integration boosts brand visibility. The theme is translation-ready, making it suitable for global businesses, and its modern, elegant design appeals to both traditional and tech-savvy audiences. With animated visuals, stunning layouts, and a sophisticated structure, Pixel Watch Center is the perfect choice for creating a premium, high-performing watches website that truly stands out."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "ThemesPixel"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://www.themepixels.net/"
+msgstr ""
+
+#: functions.php:28
+msgid "https://www.themepixels.net/products/watch-center-wordpress-theme/"
+msgstr ""
+
+#: functions.php:29
+msgid "https://themepixels.net/demo-site/pixel-watch-center/"
+msgstr ""
+
+#: functions.php:30
+msgid "https://www.themepixels.net/docs/pixel-watch-center-free/"
+msgstr ""
+
+#: functions.php:31
+msgid "https://www.themepixels.net/products/wp-theme-bundle/"
+msgstr ""
+
+#: functions.php:32
+msgid "https://wordpress.org/support/theme/pixel-watch-center"
+msgstr ""
+
+#. translators: 1: Theme name
+#: functions.php:131
+msgid "Hello! Thank you for choosing our %1$s!"
+msgstr ""
+
+#. translators: 1: Theme name
+#: functions.php:140
+msgid "%1$s has been successfully installed and is ready for use. The links below will help you get started."
+msgstr ""
+
+#: functions.php:146
+msgid "Pixel Watch Center Theme Information"
+msgstr ""
+
+#: functions.php:148
+msgid "Buy Now"
+msgstr ""
+
+#: functions.php:149
+#: themeinfo/pixel_watch_center_themeinfo_page.php:239
+msgid "Get All Themes"
+msgstr ""
+
+#: functions.php:150
+msgid "Live Demo"
+msgstr ""
+
+#: functions.php:154
+msgid "Theme Screenshot"
+msgstr ""
+
+#: inc/block-patterns.php:12
+msgid "Pages"
+msgstr ""
+
+#: inc/block-styles.php:17
+msgid "No Padding"
+msgstr ""
+
+#: inc/block-styles.php:26
+#: inc/block-styles.php:44
+#: inc/block-styles.php:53
+#: inc/block-styles.php:63
+#: inc/block-styles.php:73
+#: inc/block-styles.php:82
+msgid "Theme Style"
+msgstr ""
+
+#: inc/block-styles.php:35
+msgid "Plain"
+msgstr ""
+
+#: inc/customizer.php:22
+#: themeinfo/pixel_watch_center_themeinfo_page.php:219
+msgid "Buy Pixel Watch Center Pro"
+msgstr ""
+
+#: inc/customizer.php:23
+#: themeinfo/pixel_watch_center_themeinfo_page.php:221
+msgid "Buy Pro Theme"
+msgstr ""
+
+#: inc/customizer.php:29
+#: themeinfo/pixel_watch_center_themeinfo_page.php:231
+msgid "Preview Pro Theme"
+msgstr ""
+
+#: inc/customizer.php:30
+#: themeinfo/pixel_watch_center_themeinfo_page.php:233
+msgid "View Live Demo"
+msgstr ""
+
+#: inc/icon-function.php:26
+msgid "Please define default parameters in the form of an array."
+msgstr ""
+
+#: inc/icon-function.php:31
+msgid "Please define an SVG icon filename."
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:327
+msgid "Install Required Plugins"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:328
+msgid "Install Plugins"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: inc/TGM/class-tgm-plugin-activation.php:330
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: inc/TGM/class-tgm-plugin-activation.php:332
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:333
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#. translators: 1: plugin name(s).
+#: inc/TGM/class-tgm-plugin-activation.php:334
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/TGM/class-tgm-plugin-activation.php:340
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/TGM/class-tgm-plugin-activation.php:346
+msgid "The following plugin needs to be updated to its latest version to ensure maximum compatibility with this theme: %1$s."
+msgid_plural "The following plugins need to be updated to their latest version to ensure maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/TGM/class-tgm-plugin-activation.php:352
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/TGM/class-tgm-plugin-activation.php:358
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: inc/TGM/class-tgm-plugin-activation.php:364
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:370
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:375
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:380
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:385
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:386
+#: inc/TGM/class-tgm-plugin-activation.php:827
+#: inc/TGM/class-tgm-plugin-activation.php:2533
+#: inc/TGM/class-tgm-plugin-activation.php:3580
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:387
+#: inc/TGM/class-tgm-plugin-activation.php:3159
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:388
+#: inc/TGM/class-tgm-plugin-activation.php:2952
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name.
+#: inc/TGM/class-tgm-plugin-activation.php:390
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/TGM/class-tgm-plugin-activation.php:392
+msgid "Plugin not activated. A higher version of %s is needed for this theme. Please update the plugin."
+msgstr ""
+
+#. translators: 1: dashboard link.
+#: inc/TGM/class-tgm-plugin-activation.php:394
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:395
+msgid "Dismiss this notice"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:396
+msgid "There are one or more required or recommended plugins to install, update or activate."
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:397
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:522
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:523
+msgid "Update Required"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:934
+msgid "The remote plugin package does not contain a folder with the desired slug and renaming did not work."
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:934
+#: inc/TGM/class-tgm-plugin-activation.php:937
+msgid "Please contact the plugin provider and ask them to package their plugin according to the WordPress guidelines."
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:937
+msgid "The remote plugin package consists of more than one file, but the files are not packaged in a folder."
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:1121
+#: inc/TGM/class-tgm-plugin-activation.php:2948
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr ""
+
+#. translators: %s: version number
+#: inc/TGM/class-tgm-plugin-activation.php:1982
+msgid "TGMPA v%s"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2273
+msgid "Required"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2276
+msgid "Recommended"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2292
+msgid "WordPress Repository"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2295
+msgid "External Source"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2298
+msgid "Pre-Packaged"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2315
+msgid "Not Installed"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2319
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2321
+msgid "Active"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2327
+msgid "Required Update not Available"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2330
+msgid "Requires Update"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2333
+msgid "Update recommended"
+msgstr ""
+
+#. translators: 1: install status, 2: update status
+#: inc/TGM/class-tgm-plugin-activation.php:2342
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr ""
+
+#. translators: 1: number of plugins.
+#: inc/TGM/class-tgm-plugin-activation.php:2388
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: inc/TGM/class-tgm-plugin-activation.php:2392
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: inc/TGM/class-tgm-plugin-activation.php:2396
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: inc/TGM/class-tgm-plugin-activation.php:2400
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2482
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2490
+msgid "Installed version:"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2498
+msgid "Minimum required version:"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2510
+msgid "Available version:"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2533
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2547
+msgid "Plugin"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2548
+msgid "Source"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2549
+msgid "Type"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2553
+msgid "Version"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2554
+msgid "Status"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/TGM/class-tgm-plugin-activation.php:2603
+msgid "Install %2$s"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/TGM/class-tgm-plugin-activation.php:2608
+msgid "Update %2$s"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/TGM/class-tgm-plugin-activation.php:2614
+msgid "Activate %2$s"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2684
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2717
+msgid "Install"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2723
+msgid "Update"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2726
+msgid "Activate"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2757
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2759
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2800
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2802
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2908
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:2934
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:3158
+msgid "Plugin activation failed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/TGM/class-tgm-plugin-activation.php:3498
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#. translators: 1: plugin name, 2: error message.
+#: inc/TGM/class-tgm-plugin-activation.php:3501
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/TGM/class-tgm-plugin-activation.php:3503
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:3507
+msgid "The installation and activation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/TGM/class-tgm-plugin-activation.php:3509
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/TGM/class-tgm-plugin-activation.php:3509
+#: inc/TGM/class-tgm-plugin-activation.php:3517
+msgid "Show Details"
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/TGM/class-tgm-plugin-activation.php:3509
+#: inc/TGM/class-tgm-plugin-activation.php:3517
+msgid "Hide Details"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:3510
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/TGM/class-tgm-plugin-activation.php:3512
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:3515
+msgid "The installation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: inc/TGM/class-tgm-plugin-activation.php:3517
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: inc/TGM/class-tgm-plugin-activation.php:3518
+msgid "All installations have been completed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/TGM/class-tgm-plugin-activation.php:3520
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/TGM/tgm.php:10
+msgid "woocommerce"
+msgstr ""
+
+#: inc/TGM/tgm.php:16
+msgid "YITH WooCommerce Wishlist"
+msgstr ""
+
+#: patterns/404.php
+msgctxt "Pattern title"
+msgid "404 Page"
+msgstr ""
+
+#: patterns/404.php:9
+msgid "404"
+msgstr ""
+
+#: patterns/404.php:13
+msgid "Oops! That page cannot be found"
+msgstr ""
+
+#: patterns/archive-header-with-background.php
+msgctxt "Pattern title"
+msgid "Archive Header With Background"
+msgstr ""
+
+#: patterns/default-header.php
+msgctxt "Pattern title"
+msgid "Default Header"
+msgstr ""
+
+#: patterns/footer-columns.php
+msgctxt "Pattern title"
+msgid "Footer Columns"
+msgstr ""
+
+#: patterns/footer-columns.php:22
+msgid "Lorem Ipsum is simply dummy text of the printing and typesetting industry Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
+msgstr ""
+
+#: patterns/footer-columns.php:28
+msgid "Our Link"
+msgstr ""
+
+#: patterns/footer-columns.php:44
+msgid "Contact Us"
+msgstr ""
+
+#: patterns/footer-columns.php:48
+msgid "your location here"
+msgstr ""
+
+#: patterns/footer-columns.php:52
+msgid "+12 3456789123"
+msgstr ""
+
+#: patterns/footer-columns.php:56
+msgid "support@example.com"
+msgstr ""
+
+#: patterns/footer-columns.php:62
+msgid "Our Gallery"
+msgstr ""
+
+#: patterns/footer-columns.php:92
+msgid "All Rights Reserved."
+msgstr ""
+
+#: patterns/main-banner.php
+msgctxt "Pattern title"
+msgid "Main Banner"
+msgstr ""
+
+#: patterns/main-banner.php:19
+#: patterns/main-banner.php:77
+#: patterns/main-banner.php:135
+msgid "Latest Sport Watch"
+msgstr ""
+
+#: patterns/main-banner.php:23
+#: patterns/main-banner.php:81
+#: patterns/main-banner.php:139
+msgid "Luxurious Women's Elegant"
+msgstr ""
+
+#: patterns/main-banner.php:23
+#: patterns/main-banner.php:81
+#: patterns/main-banner.php:139
+msgid "Chain Watch"
+msgstr ""
+
+#: patterns/main-banner.php:27
+#: patterns/main-banner.php:85
+#: patterns/main-banner.php:143
+msgid "Lorem Ipsum is simply dummy text of the printing "
+msgstr ""
+
+#: patterns/main-banner.php:27
+#: patterns/main-banner.php:85
+#: patterns/main-banner.php:143
+msgid "and typesetting industry."
+msgstr ""
+
+#: patterns/main-banner.php:31
+#: patterns/main-banner.php:89
+#: patterns/main-banner.php:147
+msgid "Watch"
+msgstr ""
+
+#: patterns/main-banner.php:38
+#: patterns/main-banner.php:96
+#: patterns/main-banner.php:154
+msgid "$130.00"
+msgstr ""
+
+#: patterns/main-banner.php:43
+#: patterns/main-banner.php:101
+#: patterns/main-banner.php:159
+msgid "Shop Now"
+msgstr ""
+
+#: patterns/main-header.php
+msgctxt "Pattern title"
+msgid "Main Header"
+msgstr ""
+
+#: patterns/main-header.php:52
+msgid "Hello sign in"
+msgstr ""
+
+#: patterns/main-header.php:56
+msgid "Account"
+msgstr ""
+
+#: patterns/main-header.php:56
+msgid "Lists"
+msgstr ""
+
+#: patterns/post-header-with-background.php
+msgctxt "Pattern title"
+msgid "Post Header With Background"
+msgstr ""
+
+#: patterns/product-section.php
+msgctxt "Pattern title"
+msgid "Product Section"
+msgstr ""
+
+#: patterns/product-section.php:14
+#: patterns/product-section.php:45
+msgid "Upcoming Stock"
+msgstr ""
+
+#: patterns/product-section.php:58
+#: patterns/product-section.php:88
+#: patterns/product-section.php:118
+#: patterns/product-section.php:148
+msgid "Timeless Aura Watch"
+msgstr ""
+
+#: patterns/product-section.php:68
+#: patterns/product-section.php:98
+#: patterns/product-section.php:128
+#: patterns/product-section.php:158
+msgid "ADD TO CART"
+msgstr ""
+
+#: patterns/product-section.php:73
+#: patterns/product-section.php:103
+#: patterns/product-section.php:133
+#: patterns/product-section.php:163
+msgid "$250"
+msgstr ""
+
+#: patterns/search.php
+msgctxt "Pattern title"
+msgid "Search"
+msgstr ""
+
+#: patterns/search.php:42
+msgid "Sorry Nothing Found. Try searching..!!"
+msgstr ""
+
+#: patterns/sidebar.php
+msgctxt "Pattern title"
+msgid "Sidebar"
+msgstr ""
+
+#: patterns/sidebar.php:10
+msgid "Search"
+msgstr ""
+
+#: patterns/sidebar.php:18
+msgid "About"
+msgstr ""
+
+#: patterns/sidebar.php:22
+msgid "Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown prmontserrat took a galley of type and scrambled it to make a type specimen book."
+msgstr ""
+
+#: patterns/sidebar.php:26
+msgid "Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown prmontserrat took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged."
+msgstr ""
+
+#: patterns/sidebar.php:32
+msgid "Archive"
+msgstr ""
+
+#: patterns/sidebar.php:40
+msgid "Categories"
+msgstr ""
+
+#: patterns/sidebar.php:48
+msgid "Recent Posts"
+msgstr ""
+
+#: patterns/sidebar.php:56
+msgid "Tags"
+msgstr ""
+
+#: patterns/sidebar.php:64
+msgid "Social Icons"
+msgstr ""
+
+#: patterns/sidebar.php:82
+msgid "Gallery"
+msgstr ""
+
+#. translators: 1: Theme Name.
+#: themeinfo/pixel_watch_center_themeinfo_page.php:47
+#: themeinfo/pixel_watch_center_themeinfo_page.php:48
+msgid "%1$s Info"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:58
+msgid "Home"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:59
+msgid "Free VS Pro"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:60
+#: themeinfo/pixel_watch_center_themeinfo_page.php:576
+msgid "FAQs"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:61
+msgid "Free Theme Supports"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:62
+msgid "Please Rate Us"
+msgstr ""
+
+#. translators: 1: Theme Name.
+#: themeinfo/pixel_watch_center_themeinfo_page.php:74
+msgid "%1$s - Version %2$s"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:81
+msgid "Visit Sites :-"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:84
+msgid "View Website"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:88
+msgid "View Demo Site"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:92
+msgid "Contact Support"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:96
+#: themeinfo/pixel_watch_center_themeinfo_page.php:225
+msgid "Documentation"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:185
+msgid "Pixel Watch Center Pro"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:186
+msgid "Get all of the features that are infinite!!!"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:187
+msgid "Upgrade To Pro"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:220
+msgid "To get limitless features and improvements, buy the Pixel Watch Center Theme Pro edition."
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:226
+msgid "Do you need additional information? You may find detailed instructions on how to use the Pixel Watch Center Theme in our extensive documentation."
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:227
+msgid "Go to Free Docs"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:232
+msgid "Explore our Pro Themes full potential! To see the stunning designs and high-end functionality, click the Live Demo button."
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:237
+msgid "Get the Bundle"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:238
+msgid "Introducing the WP Theme Bundle by Theme Pixel, a comprehensive collection of over 50 professionally designed WordPress themes tailored for various niches and businesses."
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:253
+msgid "HOME"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:256
+msgid "Theme screenshot"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:262
+msgid "Quick Customizer Settings"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:265
+msgid "Go To Customizer"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:275
+msgid "Site Identity"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:278
+#: themeinfo/pixel_watch_center_themeinfo_page.php:292
+#: themeinfo/pixel_watch_center_themeinfo_page.php:306
+#: themeinfo/pixel_watch_center_themeinfo_page.php:320
+#: themeinfo/pixel_watch_center_themeinfo_page.php:334
+#: themeinfo/pixel_watch_center_themeinfo_page.php:348
+msgid "Customize"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:289
+msgid "Color Settings"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:303
+msgid "Layout Settings"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:317
+msgid "General Settings"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:331
+msgid "Frontpage Settings"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:345
+msgid "Footer Settings"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:361
+msgid "FREE VS PRO"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:366
+msgid "Features"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:367
+msgid "Free theme"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:368
+msgid "Pro Theme"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:374
+msgid "Responsive Design"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:384
+msgid "Site Logo upload"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:394
+msgid "Footer Copyright text"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:398
+msgid "Remove the copyright text from the Footer."
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:410
+msgid "Easy Customization"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:420
+msgid "Lightweight & Fast Loading"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:430
+msgid "Global Color"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:440
+msgid "Regular Bug Fixes"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:450
+#: themeinfo/pixel_watch_center_themeinfo_page.php:532
+msgid "Premium Support"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:460
+msgid "Theme Sections"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:463
+msgid "2 Sections"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:464
+msgid "15+ Sections"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:470
+msgid "Custom colors"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:474
+msgid "Choose a color for links, buttons, icons and so on."
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:486
+msgid "Google fonts"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:490
+msgid "You can choose and use over 600 different fonts, for the logo, the menu and the titles."
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:502
+msgid "Compatible with Popular Plugins"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:512
+msgid "Translation & WPML Ready"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:522
+msgid "SEO Optimized"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:542
+msgid "Extensive Customization"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:552
+msgid "Custom Post Types"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:562
+msgid "High-Level Compatibility with Modern Browsers"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:583
+msgid "What is the difference between Free and Pro?"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:589
+msgid "The themes are well-made in both their free and premium versions. But there are a lot more features in the Pro edition."
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:592
+msgid "You may quickly alter the appearance and feel of your website with the Pro version. You can alter your websites color and typeface with a few clicks. With more customization choices, the premium version gives you greater control over the theme. In addition, the theme offers more layout options and sections than the free version."
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:601
+msgid "What are the advantages of upgrading to the Premium version?"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:607
+msgid "In addition to the additional features and regular upgrades, the Premium version comes with premium support. Compared to the free assistance, you will receive a much faster response if you encounter any theme problems."
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:616
+msgid "Upgrading to the Pro version- will I lose my changes?"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:622
+msgid "Your posts, pages, media, categories, and other data will all be preserved when you upgrade to the Pro theme."
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:625
+msgid "You will need to configure the extra features via the customizer, though, because the Pro edition has more features and options. It just takes a few minutes to complete this easy process."
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:628
+msgid "There is a lot of flexibility in the Pro version to accommodate future updates. As a result, it differs slightly from the free theme yet is incredibly versatile and user-friendly."
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:637
+msgid "How do I change the copyright text?"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:643
+msgid "You can change the copyright text going to Appearance > Customize > Footer Option > And here you can find (Edit Footer Copyright Text)"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:652
+msgid "Why is my theme not working well?"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:658
+msgid "It could be a plugin conflict if your customizer is not loading correctly or if you are experiencing problems with the theme."
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:661
+msgid "Deactivate every plugin first, with the exception of those the theme suggests, to resolve the problem. After that, use \"Ctrl+Shift+R\" on Windows to force a new page load. Once the problems have been resolved, begin turning on each plugin individually, then refresh and verify your website each time. This will assist you in identifying the problematic plugin."
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:664
+msgid "Please get in touch with us if this was not helpful."
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:673
+msgid "How can I solve my issues quickly and get faster support?"
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:679
+msgid "Please make sure you have updated the theme to the most recent version before sending us a support ticket for any problems. The theme update may have resolved the issue."
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:682
+msgid "Please try to include as much information as you can in your support ticket submission so that we can address your issue more quickly. We advise you to email us one or more screenshots that clearly illustrate the problems and include the URL of your website."
+msgstr ""
+
+#: themeinfo/pixel_watch_center_themeinfo_page.php:685
+msgid "Please be patient with us as we may have a delayed response time during the weekend."
+msgstr ""
+
+#: styles/brown.json
+msgctxt "Style variation name"
+msgid "Brown"
+msgstr ""
+
+#: styles/brown.json
+#: styles/Gold.json
+#: styles/orange.json
+#: styles/pink.json
+#: styles/Purple.json
+#: styles/Red.json
+#: styles/sky-blue.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Background"
+msgstr ""
+
+#: styles/brown.json
+#: styles/Gold.json
+#: styles/orange.json
+#: styles/pink.json
+#: styles/Purple.json
+#: styles/Red.json
+#: styles/sky-blue.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Partial"
+msgstr ""
+
+#: styles/brown.json
+#: styles/orange.json
+#: styles/pink.json
+#: styles/sky-blue.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "accent"
+msgstr ""
+
+#: styles/brown.json
+#: styles/Gold.json
+#: styles/orange.json
+#: styles/pink.json
+#: styles/Purple.json
+#: styles/Red.json
+#: styles/sky-blue.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: styles/brown.json
+#: styles/Gold.json
+#: styles/orange.json
+#: styles/pink.json
+#: styles/Purple.json
+#: styles/Red.json
+#: styles/sky-blue.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Border Color"
+msgstr ""
+
+#: styles/brown.json
+#: styles/Gold.json
+#: styles/orange.json
+#: styles/pink.json
+#: styles/Purple.json
+#: styles/Red.json
+#: styles/sky-blue.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Secondary"
+msgstr ""
+
+#: styles/brown.json
+#: styles/Gold.json
+#: styles/orange.json
+#: styles/pink.json
+#: styles/Purple.json
+#: styles/Red.json
+#: styles/sky-blue.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Heading"
+msgstr ""
+
+#: styles/brown.json
+#: styles/Gold.json
+#: styles/orange.json
+#: styles/pink.json
+#: styles/Purple.json
+#: styles/Red.json
+#: styles/sky-blue.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Body Text"
+msgstr ""
+
+#: styles/brown.json
+#: styles/Gold.json
+#: styles/orange.json
+#: styles/pink.json
+#: styles/Purple.json
+#: styles/Red.json
+#: styles/sky-blue.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Tertiary Text Color"
+msgstr ""
+
+#: styles/brown.json
+#: styles/Gold.json
+#: styles/orange.json
+#: styles/pink.json
+#: styles/Purple.json
+#: styles/Red.json
+#: styles/sky-blue.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Tertiary Bg Color"
+msgstr ""
+
+#: styles/brown.json
+#: styles/Gold.json
+#: styles/orange.json
+#: styles/pink.json
+#: styles/Purple.json
+#: styles/Red.json
+#: styles/sky-blue.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Foreground"
+msgstr ""
+
+#: styles/Gold.json
+msgctxt "Style variation name"
+msgid "Gold"
+msgstr ""
+
+#: styles/Gold.json
+#: styles/Purple.json
+#: styles/Red.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr ""
+
+#: styles/orange.json
+msgctxt "Style variation name"
+msgid "Orange"
+msgstr ""
+
+#: styles/pink.json
+msgctxt "Style variation name"
+msgid "Pink"
+msgstr ""
+
+#: styles/Purple.json
+msgctxt "Style variation name"
+msgid "Purple"
+msgstr ""
+
+#: styles/Red.json
+msgctxt "Style variation name"
+msgid "Red"
+msgstr ""
+
+#: styles/sky-blue.json
+msgctxt "Style variation name"
+msgid "Sky Blue"
+msgstr ""
+
+#: styles/yellow.json
+msgctxt "Style variation name"
+msgid "Yellow"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Outfit"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Mulish"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Padauk"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Comic Neue"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Epilogue"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Raleway"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Tiny"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Upper Heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Normal"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Content Heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Site Title"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Post Title"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Semi Huge"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge (Display)"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Foreground and background"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Primary and Heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Vertical foreground to background"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Vertical background to foreground"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal primary to foreground"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal primary to background"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal primary to heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Projects Overlay"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer Columns"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Post Content"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Page Content"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blank"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single Post (Sidebar on Left)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single Post (No Sidebar)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Post (No Header Image)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single Page (Sidebar on Right)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single Page (Sidebar on Left)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page (No Header Image)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blog Page (Right Sidebar)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blog Page (Left Sidebar)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blog Page (No Sidebar)"
+msgstr ""
